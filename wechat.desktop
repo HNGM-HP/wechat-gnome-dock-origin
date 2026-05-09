@@ -1,0 +1,11 @@
+[Desktop Entry]
+Name=微信
+Name[zh_CN]=微信
+Comment=WeChat
+Exec=/home/hp/.local/bin/wechat-launcher.sh
+Icon=wechat
+Terminal=false
+Type=Application
+Categories=Network;InstantMessaging;
+StartupNotify=false
+StartupWMClass=wechat
